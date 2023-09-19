@@ -3,15 +3,12 @@ Welcome to the Starfield- wiki!
 ## Participant B
 
 ANQI LIAO: 
-
 Hello, sir. Thank you for taking the time to participate in our interview during your work break. Could you please tell us what your current work mainly involves?
 
 INTERVIEWEE B: 
-
 Sure, what our team is currently **tasked with is transforming an old residential area into a parking lot**. We've already demolished most of the old buildings though.
 
 ANQI LIAO: 
-
 How long have you and your team been in charge of this project?
 
 INTERVIEWEE B:
